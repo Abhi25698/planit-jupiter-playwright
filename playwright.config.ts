@@ -11,7 +11,7 @@ export default defineConfig({
   reporter: [['list'], ['html', { open: 'never' }]],
 
   use: {
-    baseURL: process.env.BASE_URL ?? 'http://jupiter.cloud.planittesting.com',
+    baseURL: process.env.BASE_URL ?? 'https://jupiter.cloud.planittesting.com',
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
