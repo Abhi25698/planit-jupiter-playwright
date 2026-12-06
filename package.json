@@ -1,12 +1,16 @@
 {
   "name": "planit-jupiter-playwright",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
   "keywords": [],
-  "author": "",
+  "author": "Abhishek Kakulavarapu",
   "license": "ISC",
-  "description": "",
+  "description": "Playwright + TypeScript UI automation for Jupiter Toys (Planit technical assessment)",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11"
