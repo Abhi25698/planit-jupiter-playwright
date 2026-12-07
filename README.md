@@ -70,7 +70,7 @@ To run against another environment: `BASE_URL=https://your-env.example.com npm t
 - **Prices are read from the shop page, not hard-coded,** then compared with the cart.
 - **Money is handled in cents** to avoid floating-point errors. The cart total is displayed differently from other amounts ("116.9" vs "$21.98"), so amounts are compared as numbers, not text.
 - **Exact product name matching:** the shop has three "… Bear" products, so locators match the full name.
-- **Stable locators:** element ids are used on the contact form because its labels aren't linked to the inputs. Navigation links are scoped to the top menu because the home page has a second "Shop" link.
+- **Stable locators:** element ids are used on the contact form because they're unique and stable. Navigation links are scoped to the top menu because the home page has a second "Shop" link.
 - **Soft assertions in TC03** report every incorrect price or subtotal in one run, not just the first.
 
 ## Continuous integration

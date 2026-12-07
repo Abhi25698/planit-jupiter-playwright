@@ -19,7 +19,7 @@ export class ContactPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    // Ids used because the form labels are not linked to their inputs
+    // Ids are unique and stable on this form
     this.forenameInput = page.locator('#forename');
     this.emailInput = page.locator('#email');
     this.messageInput = page.locator('#message');
