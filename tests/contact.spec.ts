@@ -33,7 +33,7 @@ test.describe('Contact page', () => {
       await contactPage.fillMandatoryFields(validContact);
       await contactPage.submit();
 
-      // The "Sending feedback" popup takes ~10s, so this one check waits up to 30s
+      // The "Sending feedback" popup takes 4-21s, so this one check waits up to 30s
       await expect(contactPage.successMessage).toHaveText(
         `Thanks ${validContact.forename}, we appreciate your feedback.`,
         { timeout: 30_000 },
